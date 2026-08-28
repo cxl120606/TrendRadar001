@@ -64,6 +64,8 @@ platforms:
     - id: "thepaper"
       name: "澎湃新闻"
 # 科技类
+    - id: "nowcoder"
+      name: "牛客网"
     - id: "ithome"
       name: "IT之家"
     - id: "juejin"
@@ -76,8 +78,6 @@ platforms:
       name: "Solidot"
     - id: "v2ex"
       name: "V2EX"
-    - id: "nowcoder"
-      name: "牛客网"
     - id: "sspai"
       name: "少数派"
     - id: "producthunt"
